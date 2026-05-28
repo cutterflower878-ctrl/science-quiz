@@ -1,0 +1,280 @@
+HTML
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบฝึกหัด เรื่อง ส่วนประกอบของต้นไม้ ป.4</title>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2e7d32;
+            --primary-light: #e8f5e9;
+            --accent: #ffb300;
+            --text: #37474f;
+            --bg: #f1f8e9;
+        }
+        body {
+            font-family: 'Chakra Petch', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            max-width: 700px;
+            width: 100%;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+        }
+        .header {
+            text-align: center;
+            background: linear-gradient(135deg, #4caf50, #2e7d32);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+        .header h1 { margin: 0; font-size: 24px; }
+        .header p { margin: 5px 0 0 0; opacity: 0.9; font-size: 16px; }
+        .user-info {
+            background: var(--primary-light);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border: 2px dashed #a5d6a7;
+        }
+        .user-info label { display: block; font-weight: bold; margin-bottom: 8px; color: var(--primary); }
+        .user-info input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #c8e6c9;
+            border-radius: 8px;
+            font-size: 16px;
+            box-sizing: border-box;
+            font-family: 'Chakra Petch', sans-serif;
+        }
+        .user-info input:focus { outline: none; border-color: var(--primary); }
+        .quiz-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+        .question { font-weight: bold; font-size: 18px; margin-bottom: 15px; color: #1b5e20; }
+        .options { display: grid; grid-template-columns: 1fr; gap: 10px; }
+        .option-label {
+            display: flex;
+            align-items: center;
+            padding: 12px 15px;
+            border: 2px solid #f5f5f5;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            background: #fafafa;
+        }
+        .option-label:hover { background: #f0f4c3; border-color: #dce775; }
+        .option-label input { margin-right: 12px; transform: scale(1.2); }
+        .btn-submit {
+            display: block;
+            width: 100%;
+            background: linear-gradient(135deg, #ffb300, #ff8f00);
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(255,143,0,0.3);
+            transition: all 0.2s;
+            font-family: 'Chakra Petch', sans-serif;
+            margin-top: 30px;
+        }
+        .btn-submit:hover { transform: translateY(-2px); box-shadow: 0 6px 15px rgba(255,143,0,0.4); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>🌿 แบบฝึกหัด: ส่วนประกอบของต้นไม้ ป.4</h1>
+        <p>กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี</p>
+    </div>
+
+    <div class="user-info">
+        <label for="studentName">👉 ก่อนทำแบบฝึกหัด กรอกชื่อ-นามสกุล และเลขที่ ตรงนี้ลูก:</label>
+        <input type="text" id="studentName" placeholder="เด็กชาย/เด็กหญิง ......................... เลขที่ ...." required>
+    </div>
+
+    <form id="quizForm">
+        <!-- ข้อ 1 -->
+        <div class="quiz-card">
+            <div class="question">1. ส่วนประกอบใดของต้นไม้ที่ทำหน้าที่ยึดลำต้นให้ติดกับดินและดูดซึมน้ำและแร่ธาตุ?</div>
+            <div class="options">
+                <label class="option-label"><input type="radio" name="q1" value="ก"> ก. ลำต้น</label>
+                <label class="option-label"><input type="radio" name="q1" value="ข"> ข. ราก</label>
+                <label class="option-label"><input type="radio" name="q1" value="ค"> ค. ใบ</label>
+                <label class="option-label"><input type="radio" name="q1" value="ง"> ง. ดอก</label>
+            </div>
+        </div>
+
+        <!-- ข้อ 2 -->
+        <div class="quiz-card">
+            <div class="question">2. ภายในลำต้นของพืชมีท่อลำเลียงน้ำและแร่ธาตุจากรากขึ้นไปสู่ใบ มีชื่อเรียกว่าอะไร?</div>
+            <div class="options">
+                <label class="option-label"><input type="radio" name="q2" value="ก"> ก. ไซเล็ม (Xylem)</label>
+                <label class="option-label"><input type="radio" name="q2" value="ข"> ข. โฟลเอ็ม (Phloem)</label>
+                <label class="option-label"><input type="radio" name="q2" value="ค"> ค. ปากใบ</label>
+                <label class="option-label"><input type="radio" name="q2" value="ง"> ง. คลอโรฟิลล์</label>
+            </div>
+        </div>
+
+        <!-- ข้อ 3 -->
+        <div class="quiz-card">
+            <div class="question">3. กระบวนการสังเคราะห์ด้วยแสงหรือการสร้างอาหารของพืช เกิดขึ้นที่ส่วนประกอบใดมากที่สุด?</div>
+            <div class="options">
+                <label class="option-label"><input type="radio" name="q3" value="ก"> ก. ผล</label>
+                <label class="option-label"><input type="radio" name="q3" value="ข"> ข. ดอก</label>
+                <label class="option-label"><input type="radio" name="q3" value="ค"> ค. ใบ</label>
+                <label class="option-label"><input type="radio" name="q3" value="ง"> ง. ราก</label>
+            </div>
+        </div>
+
+        <!-- ข้อ 4 -->
+        <div class="quiz-card">
+            <div class="question">4. พืชใช้โครงสร้างใดบนใบในการคายน้ำและแลกเปลี่ยนแก๊ส?</div>
+            <div class="options">
+                <label class="option-label"><input type="radio" name="q4" value="ก"> ก. ก้านใบ</label>
+                <label class="option-label"><input type="radio" name="q4" value="ข"> ข. เส้นใบ</label>
+                <label class="option-label"><input type="radio" name="q4" value="ค"> ค. ขอบใบ</label>
+                <label class="option-label"><input type="radio" name="q4" value="ง"> ง. ปากใบ</label>
+            </div>
+        </div>
+
+        <!-- ข้อ 5 -->
+        <div class="quiz-card">
+            <div class="question">5. สารสีเขียวที่อยู่บนใบไม้และจำเป็นต่อกระบวนการสร้างอาหารของพืชคือสารใด?</div>
+            <div class="options">
+                <label class="option-label"><input type="radio" name="q5" value="ก"> ก. คลอโรฟิลล์</label>
+                <label class="option-label"><input type="radio" name="q5" value="ข"> ข. ออกซิเจน</label>
+                <label class="option-label"><input type="radio" name="q5" value="ค"> ค. กลูโคส</label>
+                <label class="option-label"><input type="radio" name="q5" value="ง"> ง. คาร์บอนไดออกไซด์</label>
+            </div>
+        </div>
+
+        <!-- ข้อ 6 -->
+        <div class="quiz-card">
+            <div class="question">6. ส่วนประกอบใดของดอกไม้ที่มีสีสันสวยงามหรือมีกลิ่นหอม เพื่อทำหน้าที่ล่อแมลงให้มาช่วยผสมเกสร?</div>
+            <div class="options">
+                <label class="option-label"><input type="radio" name="q6" value="ก"> ก. เกสรเพศผู้</label>
+                <label class="option-label"><input type="radio" name="q6" value="ข"> ข. กลีบดอก</label>
+                <label class="option-label"><input type="radio" name="q6" value="ค"> ค. กลีบเลี้ยง</label>
+                <label class="option-label"><input type="radio" name="q6" value="ง"> ง. เกสรเพศเมีย</label>
+            </div>
+        </div>
+
+        <!-- ข้อ 7 -->
+        <div class="quiz-card">
+            <div class="question">7. หลังจากดอกไม้ได้รับการผสมเกสรแล้ว ส่วนของ "รังไข่" จะเจริญเติบโตกลายเป็นสิ่งใด?</div>
+            <div class="options">
+                <label class="option-label"><input type="radio" name="q7" value="ก"> ก. เมล็ด</label>
+                <label class="option-label"><input type="radio" name="q7" value="ข"> ข. เนื้อของผลไม้</label>
+                <label class="option-label"><input type="radio" name="q7" value="ค"> ค. ใบเลี้ยง</label>
+                <label class="option-label"><input type="radio" name="q7" value="ง"> ง. รากแก้ว</label>
+            </div>
+        </div>
+
+        <!-- ข้อ 8 -->
+        <div class="quiz-card">
+            <div class="question">8. เมื่อพืชสร้างอาหาร (น้ำตาล) ได้มากเกินความต้องการ พืชจะเปลี่ยนไปเก็บสะสมสำรองไว้ในรูปของสารใด?</div>
+            <div class="options">
+                <label class="option-label"><input type="radio" name="q8" value="ก"> ก. แป้ง</label>
+                <label class="option-label"><input type="radio" name="q8" value="ข"> ข. ไขมัน</label>
+                <label class="option-label"><input type="radio" name="q8" value="ค"> ค. โปรตีน</label>
+                <label class="option-label"><input type="radio" name="q8" value="ง"> ง. วิตามิน</label>
+            </div>
+        </div>
+
+        <!-- ข้อ 9 -->
+        <div class="quiz-card">
+            <div class="question">9. ข้อใดคือหน้าที่หลักที่สำคัญที่สุดของ "ลำต้น"?</div>
+            <div class="options">
+                <label class="option-label"><input type="radio" name="q9" value="ก"> ก. ดูดน้ำจากใต้ดิน</label>
+                <label class="option-label"><input type="radio" name="q9" value="ข"> ข. ชูกิ่งก้านใบให้รับแสงแดดและลำเลียงสารอาหาร</label>
+                <label class="option-label"><input type="radio" name="q9" value="ค"> ค. หายใจและคายน้ำ</label>
+                <label class="option-label"><input type="radio" name="q9" value="ง"> ง. สืบพันธุ์เพื่อขยายพันธุ์</label>
+            </div>
+        </div>
+
+        <!-- ข้อ 10 -->
+        <div class="quiz-card">
+            <div class="question">10. แก๊สชนิดใดที่พืชดึงเข้าไปจากอากาศเพื่อใช้เป็นวัตถุดิบในการสังเคราะห์ด้วยแสง?</div>
+            <div class="options">
+                <label class="option-label"><input type="radio" name="q10" value="ก"> ก. แก๊สออกซิเจน</label>
+                <label class="option-label"><input type="radio" name="q10" value="ข"> ข. แก๊สไนโตรเจน</label>
+                <label class="option-label"><input type="radio" name="q10" value="ค"> ค. แก๊สคาร์บอนไดออกไซด์</label>
+                <label class="option-label"><input type="radio" name="q10" value="ง"> ง. แก๊สไฮโดรเจน</label>
+            </div>
+        </div>
+
+        <button type="button" class="btn-submit" onclick="submitQuiz()">🚀 ตรวจคำตอบและส่งอีเมลหาคุณครู</button>
+    </form>
+</div>
+
+<script>
+    function submitQuiz() {
+        const teacherEmail = "sunisasukphon@gmail.com"; // 🌟 คุณครูเปลี่ยนอีเมลตรงนี้ได้เลยครับ 🌟
+        const studentName = document.getElementById('studentName').value.trim();
+        
+        if (!studentName) {
+            alert("❌ หนูยังไม่ได้กรอกชื่อ-นามสกุลเลยลูก กรอกก่อนส่งนะครับ!");
+            document.getElementById('studentName').focus();
+            return;
+        }
+
+        const answers = { q1: "ข", q2: "ก", q3: "ค", q4: "ง", q5: "ก", q6: "ข", q7: "ข", q8: "ก", q9: "ข", q10: "ค" };
+        let score = 0;
+        let totalQuestions = 10;
+        let details = "";
+
+        for (let i = 1; i <= totalQuestions; i++) {
+            const selected = document.querySelector(`input[name="q${i}"]:checked`);
+            const studentAns = selected ? selected.value : "ไม่ได้ตอบ";
+            const correctAns = answers[`q${i}`];
+            
+            if (studentAns === correctAns) {
+                score++;
+                details += `ข้อ ${i}: ถูก (ตอบ ${studentAns})\n`;
+            } else {
+                details += `ข้อ ${i}: ผิด (ตอบ ${studentAns} / เฉลย ${correctAns})\n`;
+            }
+        }
+
+        // สร้างเนื้อหาที่จะส่งเข้าเมล
+        const subject = encodeURIComponent(`ผลสอบวิทย์ ป.4 ของ ${studentName}`);
+        const body = encodeURIComponent(
+            `เรียนคุณครู,\n\n` +
+            `นักเรียนได้ทำแบบฝึกหัดออนไลน์เรียบร้อยแล้ว\n` +
+            `ชื่อผู้ทำ: ${studentName}\n` +
+            `คะแนนที่ได้: ${score} / ${totalQuestions} คะแนน\n\n` +
+            `--- รายละเอียดคำตอบ ---\n` +
+            `${details}\n` +
+            `ส่งจากระบบควิซออนไลน์ ป.4`
+        );
+
+        // เปิดแอปเมลเพื่อส่งข้อมูล
+        window.location.href = `mailto:${teacherEmail}?subject=${subject}&body=${body}`;
+        
+        alert(`🎉 ทำเสร็จแล้วจ้า! หนูได้คะแนน ${score}/${totalQuestions}\nระบบกำลังเปิดแอปอีเมลเพื่อส่งคะแนนให้คุณครูนะครับ กดปุ่มส่ง (Send) ในแอปเมลได้เลย!`);
+    }
+</script>
+
+</body>
+</html>
